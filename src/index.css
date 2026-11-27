@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Work Sans", system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: "Bricolage Grotesque", "Work Sans", system-ui, sans-serif;
+}
